@@ -45,6 +45,7 @@ cask "cloudflare-warp"
 cask "dbeaver-community"
 # Presentations from Markdown
 cask "deckset"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -54,8 +55,6 @@ cask "google-chrome"
 cask "google-drive"
 # Java IDE by JetBrains
 cask "intellij-idea"
-# Free and open-source RSS reader
-cask "netnewswire"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # Replacement for Docker Desktop
