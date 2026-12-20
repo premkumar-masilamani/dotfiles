@@ -151,7 +151,7 @@ gc() {
 }
 
 # =========================================================
-# Git Helpers
+# Git Helpers Functions
 # =========================================================
 
 git_inside_repo() {
@@ -249,6 +249,24 @@ git_clear_branches() {
   fi
 
   git branch -D "${branches[@]}"
+}
+
+# =========================================================
+# General Functions
+# =========================================================
+
+kill_port() {
+  if [[ -z "$1" ]]; then
+    echo "Usage: kill_port <port>"
+    return 1
+  fi
+  local pids
+  pids=$(lsof -ti :"$1" -sTCP:LISTEN)
+  if [[ -z "$pids" ]]; then
+    echo "No process listening on port $1"
+    return 0
+  fi
+  echo "$pids" | xargs kill -9 && echo "Killed process(es) on port $1: $pids"
 }
 
 # =========================================================
